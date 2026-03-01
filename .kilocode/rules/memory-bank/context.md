@@ -85,3 +85,4 @@ export async function GET() {
 | Date | Changes |
 |------|---------|
 | Initial | Template created with base setup |
+| 2026-03-01 | Built full Shift Tracker app: Firebase auth, Firestore DB, Google Maps, owner/worker dashboards, real-time location tracking, shift management, notifications |
